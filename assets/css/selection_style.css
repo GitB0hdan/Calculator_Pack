@@ -1,0 +1,117 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 0;
+    box-sizing: border-box;
+    background-color: #272727;
+    color: #97D866;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+.site-header {
+    width: min(100% - 32px, 400px);
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+.header-title {
+    font-size: 20px;
+    font-weight: 700;
+}
+.github-link {
+    padding: 8px 12px;
+    border: 1px solid #97D866;
+    border-radius: 6px;
+    color: #ffffff;
+    text-decoration: none;
+}
+.github-link:hover {
+    background-color: #5F8E3B;
+}
+.calculator {
+    width: min(100% - 32px, 400px);
+    box-sizing: border-box;
+    padding: 28px;
+    border: 1px solid #5F8E3B;
+    border-radius: 12px;
+    background-color: #2C2C2C;
+}
+h1 {
+    margin-top: 0;
+    font-size: 24px;
+    text-align: center;
+}
+fieldset {
+    margin: 0 0 20px;
+    padding: 12px;
+    border: 1px solid #6DAF3B;
+    border-radius: 6px;
+}
+legend {
+    padding: 0 6px;
+}
+fieldset label,.styling-option {
+    display: block;
+    margin: 10px 0;
+    cursor: pointer;
+}
+input {
+    accent-color: #79A856;
+}
+button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid #A3CE83;
+    border-radius: 6px;
+    background-color: #5F8E3B;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #79A856;
+}
+#result {
+    margin-bottom: 0;
+    text-align: center;
+}
+#result.error {
+    color: #e57373;
+}
+a{
+    color: #94A687;
+    text-decoration: none;
+}
+a:hover{
+    color: #BBD8A5;
+}
+.site-footer {
+    width: min(100% - 32px, 400px);
+    text-align: center;
+}
+.site-footer nav h2 {
+    margin: 0 0 8px;
+    font-size: 16px;
+}
+.site-footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    flex-wrap: wrap;
+}
+.site-footer a.active {
+    color: #BBD8A5;
+    text-decoration: underline;
+}

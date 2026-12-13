@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haircut Price Calculator - Calculator Pack</title>
+    <link rel="stylesheet" href="assets/css/selection_style.css">
+    <link rel="icon" type="image/x-icon" href="assets/image/calculator.ico">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-title">Calculator_Pack</div>
+        <a class="github-link" href="https://github.com/GitB0hdan" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </header>
+    <main class="calculator">
+        <h1>Haircut Price Calculator</h1>
+
+        <fieldset>
+            <legend>Choose the length of the haircut:</legend>
+            <label>
+                <input type="radio" name="haircut" value="4">
+                Short – 4 $
+            </label>
+            <label>
+                <input type="radio" name="haircut" value="5">
+                Medium – 5 $
+            </label>
+            <label>
+                <input type="radio" name="haircut" value="7">
+                Long – 7 $
+            </label>
+        </fieldset>
+
+        <label class="styling-option">
+            <input type="checkbox" id="styling">
+            Styling (+2 $)
+        </label>
+
+        <button type="button" id="calculate">Calculate Price</button>
+        <p id="result" role="status" aria-live="polite"></p>
+    </main>
+    <footer class="site-footer">
+        <nav aria-label="Site navigation">
+            <h2>Navigation</h2>
+            <ul>
+                <li><a href="discount.html">Discount Calculator</a></li>
+                <li><a href="selection_system.html" aria-current="page" class="active">Haircut Price Calculator</a></li>
+                <li><a href="order_cost.html">Order Cost Calculator</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- Snowfall effect shared by all calculator pages -->
+    <script src="assets/js/snow.js"></script>
+    <script src="assets/js/selection_system.js"></script>
+</body>
+</html>

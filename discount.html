@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discount Calculator - Calculator Pack</title>
+    <link rel="stylesheet" href="assets/css/discount_style.css">
+    <link rel="icon" type="image/x-icon" href="assets/image/calculator.ico">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-title">Calculator_Pack</div>
+        <a class="github-link" href="https://github.com/GitB0hdan" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </header>
+    <div class="calculator">
+        <h2>Discount Calculator</h2>
+        <form id="discount-form" novalidate>
+            <label for="amount">Purchase Amount [USD]:</label>
+            <input id="amount" name="amount" type="number" step="0.01" min="0" autocomplete="off" required>
+
+            <label class="checkbox-label" for="loyalty-card">
+                <input id="loyalty-card" name="loyalty-card" type="checkbox">I have a loyalty card
+            </label>
+
+            <button type="button" onclick="calculateDiscount()">Calculate Discount</button>
+        </form>
+        <p id="message" role="status" aria-live="polite"></p>
+    </div>
+            <a href="#how-it-works-dialog" id="how-it-works-link" class="help-button" aria-haspopup="dialog" aria-controls="how-it-works-dialog">How it works?</a>
+
+    <dialog id="how-it-works-dialog" aria-labelledby="how-it-works-title">
+        <h2 id="how-it-works-title">How it works?</h2>
+        <p>You receive a 15% discount if your purchase is over $20 or if you have a loyalty card.</p>
+        <p>Otherwise, you pay the full amount.</p>
+        <button type="button" id="close-help-dialog" class="close-help-dialog">Understood</button>
+    </dialog>
+    <footer class="site-footer">
+        <nav aria-label="Site navigation">
+            <h2>Navigation</h2>
+            <ul>
+                <li><a href="discount.html" aria-current="page" class="active">Discount Calculator</a></li>
+                <li><a href="selection_system.html">Haircut Price Calculator</a></li>
+                <li><a href="order_cost.html">Order Cost Calculator</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- Snowfall effect shared by all calculator pages -->
+    <script src="assets/js/snow.js"></script>
+    <script src="assets/js/discount.js"></script>
+</body>
+</html>

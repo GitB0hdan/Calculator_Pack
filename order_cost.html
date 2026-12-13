@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Cost Calculator - Calculator Pack</title>
+    <link rel="stylesheet" href="assets/css/order_cost_style.css">
+    <link rel="icon" type="image/x-icon" href="assets/image/calculator.ico">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-title">Calculator_Pack</div>
+    <a class="github-link" href="https://github.com/GitB0hdan" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </header>
+    <div class="calculator">
+    <h2>Order Cost Calculator</h2>
+<label for="product">Select a product:</label>
+  <select id="product">
+    <option value="1300">Apple MacBook Air (M5) – 1 300 $</option>
+    <option value="700">Apple MacBook Neo – 700 $</option>
+    <option value="1700">Samsung Galaxy Z Fold 8 – 1 700 $</option>
+    <option value="600">iPad mini (A20 Pro) – 600 $</option>
+    <option value="110">Boox Pico – 110 $</option>
+  </select>
+
+  <label for="count">Number of items:</label>
+  <input type="number" id="count" min="1" value="1">
+
+  <button type="button" onclick="calculateAmount()">Calculate</button>
+
+  <p id="message" role="status" aria-live="polite"></p>
+  </div>
+  <footer class="site-footer">
+    <nav aria-label="Site navigation">
+      <h2>Navigation</h2>
+      <ul>
+        <li><a href="discount.html">Discount Calculator</a></li>
+        <li><a href="selection_system.html">Haircut Price Calculator</a></li>
+        <li><a href="order_cost.html" aria-current="page" class="active">Order Cost Calculator</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <!-- Snowfall effect shared by all calculator pages -->
+  <script src="assets/js/snow.js"></script>
+  <script src="assets/js/order_cost.js"></script>
+</body>
+</html>
